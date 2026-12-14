@@ -21,6 +21,10 @@ lang: en
 
 People quitting vaping or smoking who want help at the very moment a craving hits, not just a counter, and who would rather breathe with a calm, cute character than read charts. It is a self-help tool and does not replace a doctor.
 
+## Quitting nicotine pouches, snus or cigarettes
+
+Vape Tracker: Quit Vaping is not only for vapes. Choose nicotine pouches or cigarettes when you set up, and the app counts pouches or cigarettes per day, the price of each can or pack, money saved and time without nicotine. Snus works the same way: count each portion as a pouch. Craving help is the same for every product: one tap, 2 minutes of breathing with Haru, and a plot of the valley comes back to life.
+
 ## Questions and answers
 
 **Does it help with vaping, not just cigarettes?** Yes: disposable and pod vapes, cigarettes, heated tobacco and nicotine pouches.
@@ -28,6 +32,16 @@ People quitting vaping or smoking who want help at the very moment a craving hit
 **What happens if I slip?** Log it honestly in two taps. Every plot you brought back stays; only the time to your health milestones starts again.
 
 **Can I quit gradually?** Yes. Pick your quit date, and the app lowers your daily limit step by step until then.
+
+**Is there an app to quit nicotine pouches?** Yes. Vape Tracker: Quit Vaping counts nicotine pouches too: pouches per day, the price of a can, money saved and time without nicotine, and it helps you through each craving with 2 minutes of breathing.
+
+**Can I use it to quit snus?** Yes. Choose nicotine pouches when you set up and count each portion as a pouch; everything else works the same.
+
+**Does it help to quit smoking cigarettes?** Yes. Choose cigarettes: the app counts cigarettes per day, the price of a pack and money saved, and health milestones count from the start of your attempt.
+
+**Can I cut down on pouches or cigarettes step by step?** Yes. Pick a quit date, and the app sets a daily limit of pouches or cigarettes and lowers it step by step until that day.
+
+**What helps with a nicotine pouch or cigarette craving?** Tap "Craving a Puff" and breathe with Haru for 2 minutes. When the craving passes, it turns into warm rain that brings a plot of your valley back to life.
 
 **Does it work offline? Where is my data?** Breathing, the valley and your stats work without internet, and no account is needed. Your records stay on your device and in your own iCloud; we cannot see them.
 
@@ -103,6 +117,46 @@ Other languages: [Русский](ru/) · [Deutsch](de/) · [Français](fr/) · 
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. Pick your quit date, and the app lowers your daily limit step by step until then."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an app to quit nicotine pouches?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Vape Tracker: Quit Vaping counts nicotine pouches too: pouches per day, the price of a can, money saved and time without nicotine, and it helps you through each craving with 2 minutes of breathing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it to quit snus?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Choose nicotine pouches when you set up and count each portion as a pouch; everything else works the same."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it help to quit smoking cigarettes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Choose cigarettes: the app counts cigarettes per day, the price of a pack and money saved, and health milestones count from the start of your attempt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I cut down on pouches or cigarettes step by step?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Pick a quit date, and the app sets a daily limit of pouches or cigarettes and lowers it step by step until that day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What helps with a nicotine pouch or cigarette craving?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tap \"Craving a Puff\" and breathe with Haru for 2 minutes. When the craving passes, it turns into warm rain that brings a plot of your valley back to life."
       }
     },
     {
