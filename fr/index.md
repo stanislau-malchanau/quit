@@ -1,10 +1,10 @@
 ---
-title: "Arrêt Tabac et Vape : Compteur"
+title: "Arrêt Tabac Et Vape : Compteur"
 description: "Un compteur pour arrêter la vape et la cigarette avec un jeu tout doux : un geste quand l’envie monte, 2 minutes à respirer avec Haru le panda roux, et ta vallée revit."
 lang: fr
 ---
 
-# Arrêt Tabac et Vape : Compteur
+# Arrêt Tabac Et Vape : Compteur
 
 **Un compteur pour arrêter la vape et la cigarette avec un jeu tout doux : un geste quand l’envie monte, 2 minutes à respirer avec Haru le panda roux, et ta vallée revit. Un seul abonnement ouvre tout : sans publicité, sans autre achat. Pour toutes celles et ceux qui arrêtent les puffs et pods, la cigarette, le tabac chauffé ou les sachets de nicotine, d’un coup ou progressivement. L’app compte le temps sans nicotine, l’argent économisé et les étapes santé, et un écart n’efface rien. Elle marche hors ligne et sans compte, sur iPhone, iPhone Duo et Apple Watch.**
 
@@ -21,6 +21,10 @@ lang: fr
 
 Pour celles et ceux qui arrêtent la vape ou la cigarette et veulent de l’aide au moment même de l’envie, pas seulement un compteur, et qui préfèrent respirer avec un petit personnage apaisant plutôt que lire des graphiques. L’app est un outil d’auto-assistance et ne remplace pas un médecin.
 
+## Arrêter les sachets de nicotine, le snus ou la cigarette
+
+Arrêt Tabac Et Vape : Compteur ne sert pas qu’à la vape. Choisis les sachets de nicotine ou la cigarette à la configuration, et l’app compte les sachets ou les cigarettes par jour, le prix de chaque boîte ou paquet, l’argent économisé et le temps sans nicotine. Pour le snus, c’est pareil : compte chaque portion comme un sachet. L’aide contre l’envie est la même pour tout : un geste, 2 minutes à respirer avec Haru, et une parcelle de la vallée revit. Au Québec comme en France : vapoteuse, cigarette électronique, puff ou pod, tout se suit dans la même app.
+
 ## Questions et réponses
 
 **Ça marche pour la vape, pas seulement pour la cigarette ?** Oui : puffs et pods, cigarettes, tabac chauffé et sachets de nicotine.
@@ -28,6 +32,16 @@ Pour celles et ceux qui arrêtent la vape ou la cigarette et veulent de l’aide
 **Que se passe-t-il si je craque ?** Note-le honnêtement en deux gestes. Chaque parcelle ranimée reste, seul le temps jusqu’à tes étapes santé repart de zéro.
 
 **Je peux arrêter progressivement ?** Oui. Choisis ta date d’arrêt, et l’app baisse ta limite quotidienne petit à petit jusque-là.
+
+**Existe-t-il une app pour arrêter les sachets de nicotine ?** Oui. Arrêt Tabac Et Vape : Compteur compte aussi les sachets de nicotine : sachets par jour, prix d’une boîte, argent économisé et temps sans nicotine, et t’aide à passer chaque envie avec 2 minutes de respiration.
+
+**Et pour arrêter le snus ?** Choisis les sachets de nicotine à la configuration et compte chaque portion comme un sachet ; tout le reste marche pareil.
+
+**Ça aide à arrêter de fumer la cigarette ?** Oui. Choisis la cigarette : l’app compte les cigarettes par jour, le prix du paquet et l’argent économisé, et les étapes santé partent du début de ta tentative.
+
+**Je peux réduire les sachets ou les cigarettes petit à petit ?** Oui. Choisis ta date d’arrêt : l’app fixe une limite quotidienne de sachets ou de cigarettes et la baisse pas à pas jusqu’à ce jour.
+
+**J’ai une vapoteuse. Comment arrêter de vapoter ?** Choisis ta vapoteuse, jetable (puff) ou à pods, et ta date. Quand l’envie monte, touche « Envie d’une taffe » et respire 2 minutes avec Haru : chaque envie surmontée ranime une parcelle de ta vallée.
 
 **Ça marche hors ligne ? Où sont mes données ?** La respiration, la vallée et les statistiques marchent sans internet et sans compte. Tes données restent sur ton appareil et dans ton iCloud ; nous ne les voyons pas.
 
@@ -52,7 +66,7 @@ Autres langues: [English](../) · [Русский](../ru/) · [Deutsch](../de/) 
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "Arrêt Tabac et Vape : Compteur",
+  "name": "Arrêt Tabac Et Vape : Compteur",
   "alternateName": "Clear Valley",
   "description": "Un compteur pour arrêter la vape et la cigarette avec un jeu tout doux : un geste quand l’envie monte, 2 minutes à respirer avec Haru le panda roux, et ta vallée revit.",
   "url": "https://stanislau-malchanau.github.io/quit/fr/",
@@ -103,6 +117,46 @@ Autres langues: [English](../) · [Русский](../ru/) · [Deutsch](../de/) 
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Oui. Choisis ta date d’arrêt, et l’app baisse ta limite quotidienne petit à petit jusque-là."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Existe-t-il une app pour arrêter les sachets de nicotine ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Arrêt Tabac Et Vape : Compteur compte aussi les sachets de nicotine : sachets par jour, prix d’une boîte, argent économisé et temps sans nicotine, et t’aide à passer chaque envie avec 2 minutes de respiration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Et pour arrêter le snus ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choisis les sachets de nicotine à la configuration et compte chaque portion comme un sachet ; tout le reste marche pareil."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ça aide à arrêter de fumer la cigarette ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Choisis la cigarette : l’app compte les cigarettes par jour, le prix du paquet et l’argent économisé, et les étapes santé partent du début de ta tentative."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je peux réduire les sachets ou les cigarettes petit à petit ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Choisis ta date d’arrêt : l’app fixe une limite quotidienne de sachets ou de cigarettes et la baisse pas à pas jusqu’à ce jour."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "J’ai une vapoteuse. Comment arrêter de vapoter ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choisis ta vapoteuse, jetable (puff) ou à pods, et ta date. Quand l’envie monte, touche « Envie d’une taffe » et respire 2 minutes avec Haru : chaque envie surmontée ranime une parcelle de ta vallée."
       }
     },
     {
