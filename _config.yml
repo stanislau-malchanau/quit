@@ -1,0 +1,11 @@
+# GitHub Pages settings of the Clear Valley site (factory/templates/site/_config.yml).
+# jekyll-sitemap is built into GitHub Pages: it writes /quit/sitemap.xml with every page,
+# which scripts/geo/indexnow.py and search engines read (lesson L-297).
+title: "Vape Tracker: Quit Vaping"
+description: "A tracker to quit vaping and smoking with a cozy game: one tap on a craving, 2 minutes of breathing with Haru the red panda, and your valley comes back to life."
+url: "https://stanislau-malchanau.github.io"
+baseurl: "/quit"
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
