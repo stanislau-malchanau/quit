@@ -17,11 +17,26 @@ lang: de
 3. Die Wolke wird zu warmem Regen: Jedes überstandene Verlangen belebt ein Feld im Tal, und jeder nikotinfreie Tag befreit ein weiteres.
 4. In der Statistik siehst du die Zeit ohne Nikotin, das gesparte Geld, Gesundheitsmeilensteine mit Quellen (WHO, NHS, CDC) und wann dein Verlangen kommt.
 
+## Version 2.0: Rauchfrei werden als Spiel
+
+*Dezember 2026*
+
+- Ränge: Jede Stunde ohne Nikotin und jedes überstandene Verlangen bringen Erfahrung, neue Ränge bringen Geschenke
+- Überraschungen aus dem Dunst und ein Album mit 36 Fundstücken
+- Tagesaufgabe, Serie und eine Truhe nach jedem Verlangen
+- Haru spricht: zum Einschlafen, am Morgen und beim Verlangen, dazu ihre eigenen Lieder
+- Tag und Nacht folgen der echten Sonne, nachts leuchtet dein Tal
+- Neue Bewohner ziehen ins Tal
+
+Alles bleibt, wie es war: Tage, Felder, Geld und Einträge.
+
 ## Für wen
 
 Für alle, die mit Vapen oder Rauchen aufhören und Hilfe genau im Moment des Verlangens wollen, nicht nur einen Zähler, und die lieber mit einer ruhigen, niedlichen Figur atmen als Diagramme lesen. Die App ist eine Selbsthilfe und ersetzt keinen Arzt.
 
 ## Fragen und Antworten
+
+**Ist das ein Spiel oder eine App zum Rauchen aufhören?** Beides: Zeit ohne Nikotin, gespartes Geld, Meilensteine und Verlangen wie in einer Rauchfrei-App, dazu Erfahrung, Ränge und Überraschungen für jeden Schritt.
 
 **Hilft die App auch beim Vapen, nicht nur bei Zigaretten?** Ja: Einweg- und Pod-Vapes, Zigaretten, Tabakerhitzer und Nikotinbeutel.
 
@@ -61,6 +76,7 @@ Andere Sprachen: [English](../) · [Русский](../ru/) · [Français](../fr
     "https://apps.apple.com/app/id6826943436"
   ],
   "operatingSystem": "iOS",
+  "softwareVersion": "2.0",
   "applicationCategory": "HealthApplication",
   "inLanguage": "de",
   "offers": {
@@ -81,6 +97,14 @@ Andere Sprachen: [English](../) · [Русский](../ru/) · [Français](../fr
   "@type": "FAQPage",
   "inLanguage": "de",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ist das ein Spiel oder eine App zum Rauchen aufhören?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Beides: Zeit ohne Nikotin, gespartes Geld, Meilensteine und Verlangen wie in einer Rauchfrei-App, dazu Erfahrung, Ränge und Überraschungen für jeden Schritt."
+      }
+    },
     {
       "@type": "Question",
       "name": "Hilft die App auch beim Vapen, nicht nur bei Zigaretten?",

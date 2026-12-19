@@ -17,11 +17,26 @@ lang: pt
 3. A nuvem vira chuva morna: cada vontade vencida revive um canteiro do vale, e cada dia sem nicotina limpa outro.
 4. Em Estatísticas você vê o tempo sem nicotina, o dinheiro economizado, os marcos de saúde com fontes (OMS, NHS, CDC) e quando a vontade aparece.
 
+## Versão 2.0: parar de fumar virou jogo
+
+*Dezembro de 2026*
+
+- Níveis: cada hora sem nicotina e cada vontade vencida dão XP, e cada nível novo traz presentes
+- Surpresas da névoa e um álbum com 36 achados para colecionar
+- Uma missão do dia, uma sequência de dias e um baú a cada vontade vencida
+- A Haru fala: sessões de voz para dormir, para a manhã e para a vontade, e músicas dela
+- Manhã, dia, tarde e noite seguem o sol de verdade, e à noite seu vale brilha
+- A cada nível, novos moradores chegam ao vale
+
+Tudo continua como estava: seus dias, canteiros, dinheiro e registros.
+
 ## Para quem
 
 Para quem está largando o vape ou o cigarro e quer ajuda na hora da vontade, não só um contador, e prefere respirar com um personagem calmo e fofo a ler gráficos. É uma ferramenta de autoajuda e não substitui um médico.
 
 ## Perguntas e respostas
+
+**É um jogo ou um app para parar de fumar vape?** Os dois. Ele conta tudo o que um app para parar de fumar conta: tempo sem nicotina, dinheiro economizado, marcos de saúde e vontades. E cada passo dá XP, níveis e surpresas num jogo aconchegante, que dá vontade de voltar.
 
 **Ajuda com o vape, não só com o cigarro?** Sim: vapes descartáveis e de pod, cigarros, tabaco aquecido e sachês de nicotina.
 
@@ -61,6 +76,7 @@ Outros idiomas: [English](../) · [Русский](../ru/) · [Deutsch](../de/) 
     "https://apps.apple.com/app/id6826943436"
   ],
   "operatingSystem": "iOS",
+  "softwareVersion": "2.0",
   "applicationCategory": "HealthApplication",
   "inLanguage": "pt",
   "offers": {
@@ -81,6 +97,14 @@ Outros idiomas: [English](../) · [Русский](../ru/) · [Deutsch](../de/) 
   "@type": "FAQPage",
   "inLanguage": "pt",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "É um jogo ou um app para parar de fumar vape?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os dois. Ele conta tudo o que um app para parar de fumar conta: tempo sem nicotina, dinheiro economizado, marcos de saúde e vontades. E cada passo dá XP, níveis e surpresas num jogo aconchegante, que dá vontade de voltar."
+      }
+    },
     {
       "@type": "Question",
       "name": "Ajuda com o vape, não só com o cigarro?",
