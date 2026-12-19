@@ -17,11 +17,26 @@ lang: es
 3. La nube se convierte en lluvia cálida: cada vez que superas las ganas revive una parcela del valle, y cada día sin nicotina despeja otra.
 4. En Estadísticas ves el tiempo sin nicotina, el dinero ahorrado, los hitos de salud con sus fuentes (OMS, NHS, CDC) y cuándo llegan tus ganas.
 
+## Versión 2.0: dejarlo ahora es un juego
+
+*Diciembre de 2026*
+
+- Rangos: cada hora sin nicotina y cada vez que superas las ganas suman experiencia, y cada rango nuevo trae regalos
+- Sorpresas de la bruma y un álbum de 36 hallazgos para coleccionar
+- Una misión del día, una racha y un cofre cada vez que superas las ganas
+- Haru habla: sesiones de voz para dormir, para la mañana y para las ganas, y sus propias canciones
+- Mañana, día, tarde y noche siguen al sol real, y de noche tu valle brilla
+- Con cada rango llegan vecinos nuevos al valle
+
+Todo sigue igual: tus días, parcelas, dinero y registros.
+
 ## Para quién
 
 Para quien deja el vaper o el tabaco y quiere ayuda justo cuando llegan las ganas, no solo un contador, y prefiere respirar con un personaje tranquilo y tierno antes que mirar gráficos. Es una herramienta de autoayuda y no sustituye a un médico.
 
 ## Preguntas y respuestas
+
+**¿Es un juego o una app para dejar de vapear?** Las dos cosas: tiempo sin nicotina, dinero ahorrado, hitos de salud y ganas, como una app para dejar de fumar, y además experiencia, rangos y sorpresas en cada paso.
 
 **¿Sirve para el vaper, no solo para el tabaco?** Sí: vapers desechables y de pods, cigarrillos, tabaco calentado y bolsitas de nicotina.
 
@@ -61,6 +76,7 @@ Otros idiomas: [English](../) · [Русский](../ru/) · [Deutsch](../de/) �
     "https://apps.apple.com/app/id6826943436"
   ],
   "operatingSystem": "iOS",
+  "softwareVersion": "2.0",
   "applicationCategory": "HealthApplication",
   "inLanguage": "es",
   "offers": {
@@ -81,6 +97,14 @@ Otros idiomas: [English](../) · [Русский](../ru/) · [Deutsch](../de/) �
   "@type": "FAQPage",
   "inLanguage": "es",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Es un juego o una app para dejar de vapear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Las dos cosas: tiempo sin nicotina, dinero ahorrado, hitos de salud y ganas, como una app para dejar de fumar, y además experiencia, rangos y sorpresas en cada paso."
+      }
+    },
     {
       "@type": "Question",
       "name": "¿Sirve para el vaper, no solo para el tabaco?",

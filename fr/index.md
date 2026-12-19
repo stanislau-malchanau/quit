@@ -17,6 +17,19 @@ lang: fr
 3. Le nuage devient une pluie tiède : chaque envie surmontée ranime une parcelle de la vallée, et chaque jour sans nicotine en libère une autre.
 4. Dans Statistiques, tu vois le temps sans nicotine, l’argent économisé, les étapes santé avec leurs sources (OMS, NHS, CDC) et le moment où viennent tes envies.
 
+## Version 2.0 : arrêter devient un jeu
+
+*Décembre 2026*
+
+- Rangs : chaque heure sans nicotine et chaque envie surmontée donnent de l'expérience, et chaque rang apporte des cadeaux
+- Des surprises dans la brume et un album de 36 trouvailles
+- Mission du jour, série et coffre après chaque envie
+- Haru parle : pour s'endormir, le matin et pendant l'envie, avec ses propres chansons
+- Le jour et la nuit suivent le vrai soleil, et la nuit ta vallée s'illumine
+- De nouveaux habitants arrivent dans la vallée
+
+Tout reste en place : tes jours, tes parcelles, ton argent et tes notes.
+
 ## Pour qui
 
 Pour celles et ceux qui arrêtent la vape ou la cigarette et veulent de l’aide au moment même de l’envie, pas seulement un compteur, et qui préfèrent respirer avec un petit personnage apaisant plutôt que lire des graphiques. L’app est un outil d’auto-assistance et ne remplace pas un médecin.
@@ -26,6 +39,8 @@ Pour celles et ceux qui arrêtent la vape ou la cigarette et veulent de l’aide
 Arrêt Tabac Et Vape : Compteur ne sert pas qu’à la vape. Choisis les sachets de nicotine ou la cigarette à la configuration, et l’app compte les sachets ou les cigarettes par jour, le prix de chaque boîte ou paquet, l’argent économisé et le temps sans nicotine. Pour le snus, c’est pareil : compte chaque portion comme un sachet. L’aide contre l’envie est la même pour tout : un geste, 2 minutes à respirer avec Haru, et une parcelle de la vallée revit. Au Québec comme en France : vapoteuse, cigarette électronique, puff ou pod, tout se suit dans la même app.
 
 ## Questions et réponses
+
+**C'est un jeu ou une appli pour arrêter de vapoter ?** Les deux : le temps sans nicotine, l'argent économisé, les étapes santé et les envies, comme une appli pour arrêter de fumer, plus de l'expérience, des rangs et des surprises à chaque pas.
 
 **Ça marche pour la vape, pas seulement pour la cigarette ?** Oui : puffs et pods, cigarettes, tabac chauffé et sachets de nicotine.
 
@@ -75,6 +90,7 @@ Autres langues: [English](../) · [Русский](../ru/) · [Deutsch](../de/) 
     "https://apps.apple.com/app/id6826943436"
   ],
   "operatingSystem": "iOS",
+  "softwareVersion": "2.0",
   "applicationCategory": "HealthApplication",
   "inLanguage": "fr",
   "offers": {
@@ -95,6 +111,14 @@ Autres langues: [English](../) · [Русский](../ru/) · [Deutsch](../de/) 
   "@type": "FAQPage",
   "inLanguage": "fr",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "C'est un jeu ou une appli pour arrêter de vapoter ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les deux : le temps sans nicotine, l'argent économisé, les étapes santé et les envies, comme une appli pour arrêter de fumer, plus de l'expérience, des rangs et des surprises à chaque pas."
+      }
+    },
     {
       "@type": "Question",
       "name": "Ça marche pour la vape, pas seulement pour la cigarette ?",

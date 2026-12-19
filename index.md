@@ -17,6 +17,19 @@ lang: en
 3. The cloud turns into warm rain: every craving you get through brings a plot of the valley back to life, and every nicotine-free day clears another.
 4. In Statistics, see time without nicotine, money saved, health milestones with their sources (WHO, NHS, CDC) and when your cravings come.
 
+## Version 2.0: quitting becomes a game
+
+*December 2026*
+
+- Ranks: every hour without nicotine and every craving you get through earn XP, and each new rank brings gifts
+- Surprises from the haze and an album of 36 finds to collect
+- A daily mission, a streak, and a breath chest after every craving
+- Haru speaks: voice sessions for bedtime, mornings and cravings, and songs of her own
+- Morning, day, evening and night follow the real sun, and at night your valley glows
+- New residents move into the valley as your rank grows
+
+Everything stays as it was: your days, plots, money and records.
+
 ## Who it is for
 
 People quitting vaping or smoking who want help at the very moment a craving hits, not just a counter, and who would rather breathe with a calm, cute character than read charts. It is a self-help tool and does not replace a doctor.
@@ -26,6 +39,8 @@ People quitting vaping or smoking who want help at the very moment a craving hit
 Vape Tracker: Quit Vaping is not only for vapes. Choose nicotine pouches or cigarettes when you set up, and the app counts pouches or cigarettes per day, the price of each can or pack, money saved and time without nicotine. Snus works the same way: count each portion as a pouch. Craving help is the same for every product: one tap, 2 minutes of breathing with Haru, and a plot of the valley comes back to life.
 
 ## Questions and answers
+
+**Is it a game or a quit vaping tracker?** Both. It counts everything a quit smoking app counts: time without nicotine, money saved, health milestones and cravings. And every step earns XP, ranks and surprises in a cozy game, so coming back is something to look forward to.
 
 **Does it help with vaping, not just cigarettes?** Yes: disposable and pod vapes, cigarettes, heated tobacco and nicotine pouches.
 
@@ -56,7 +71,7 @@ Questions, a problem or an idea? Write to **7tam.official@gmail.com**. We answer
 - **Subscription:** manage or cancel it in iOS Settings > [your name] > Subscriptions, or in the app under Settings > Subscription.
 - **Restore a purchase** on a new phone or after reinstalling: Settings > Subscription > Restore Purchases.
 
-[Privacy Policy](privacy) · [Terms of Use](terms)
+[Privacy Policy](privacy) · [Terms of Use](terms) · [Press kit](press)
 
 The app is not medical advice and does not replace a doctor. Milestones are general information from public health sources.
 
@@ -75,6 +90,7 @@ Other languages: [Русский](ru/) · [Deutsch](de/) · [Français](fr/) · 
     "https://apps.apple.com/app/id6826943436"
   ],
   "operatingSystem": "iOS",
+  "softwareVersion": "2.0",
   "applicationCategory": "HealthApplication",
   "inLanguage": "en",
   "offers": {
@@ -95,6 +111,14 @@ Other languages: [Русский](ru/) · [Deutsch](de/) · [Français](fr/) · 
   "@type": "FAQPage",
   "inLanguage": "en",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it a game or a quit vaping tracker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both. It counts everything a quit smoking app counts: time without nicotine, money saved, health milestones and cravings. And every step earns XP, ranks and surprises in a cozy game, so coming back is something to look forward to."
+      }
+    },
     {
       "@type": "Question",
       "name": "Does it help with vaping, not just cigarettes?",
